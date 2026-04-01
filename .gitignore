@@ -1,0 +1,15 @@
+# Sensitive config (contains DB credentials and API keys)
+includes/config.php
+
+# Uploaded files
+uploads/temp/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

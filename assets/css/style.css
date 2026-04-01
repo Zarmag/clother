@@ -1,0 +1,518 @@
+@font-face {
+    font-family: 'Manrope';
+    src: url('fonts/Manrope.ttf') format('ttf');
+    font-weight: 500;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Manrope';
+  }
+
+#conteiner {
+  
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+    /* border: 1px solid  */
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 88px;
+    width: 1200px;
+    /* border: 1px solid ; */
+}
+
+#info_nav1 {
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+#info_nav1 > a {
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    
+}
+#info_nav2 {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+    
+    
+}
+#info_nav2 a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+#info_nav3 {
+    display: flex;
+    gap: 10px;
+}
+
+#info_nav3 a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* hero section #################################################################################*/
+
+
+#hero {
+    display: flex;
+    width: 100vw;
+    border: 1px solid gray;
+    justify-content: space-around;
+    margin-bottom: 160px;
+}
+#hero_section {
+    display: flex;
+    justify-content: center;
+    width: 1200px;
+    height: 860px;
+    /* border: 1px solid red; */
+    position: relative;
+}
+#info_hero {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#info_hero1 {
+    width: 270px;
+    height: 146px;
+    font-size: 94px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    
+    /* border: 1px solid gray; */
+    text-align: center;
+
+
+}
+#info_hero12 {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    color: #6F6F6F;
+    line-height: 150%;
+    text-align: center;
+    
+
+}
+
+#info_hero2 {
+    font-size: 94px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    line-height: 1;
+    /* border: 1px solid gray; */
+}
+#object_tovar {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: absolute;
+    bottom: 60px;
+    right: 47px;
+    width: 245px;
+    height: 245px;
+    border: 1px solid black;
+    border-radius: 8px;
+
+}
+
+#object_tovar ul li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#img_main {
+    width: 440px;
+    height: 739px;
+    /* border: 1px solid rgb(4, 192, 4); */
+}
+
+#name_tovar {
+    /* border: 1px solid blue; */
+    text-align: center;
+}
+
+
+/* Общий сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main {
+    display: flex;
+    width: 100vw;
+    /* border: 1px solid gray; */
+    justify-content: center;
+    margin-bottom: 160px;
+}
+
+#collection {
+    display: flex;
+    width: 1200px;
+    height: 1000px;
+    border: 1px solid gray;
+}
+
+/* Левая часть с WINTER */
+#name_year {
+    width: 165px;
+    height: 1000px;
+    font-size: 120px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    border: 1px solid gray;
+
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-orientation: mixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Правая часть с карточками */
+#clother {
+    width: 1035px;
+    height: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* вертикальное центрирование всей группы карточек */
+    padding: 0;
+    
+    /* overflow: hidden;     /* можно убрать, если всё влезает */
+}
+
+/* Контейнер трёх колонок */
+#case_clother {
+    display: flex;
+    justify-content: center;  /* горизонтальное центрирование колонок */
+    gap: 10px;          /* занять всю высоту #clother */
+}
+
+/* Каждая колонка */
+#case_clother > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* вертикальное центрирование карточек внутри колонки */
+    gap: 10px;
+}
+
+/* Фиксируем ширину колонок */
+#case_clother > div:nth-child(1) {
+    width: 480px;            /* под большую карточку */
+}
+#case_clother > div:nth-child(2),
+#case_clother > div:nth-child(3) {
+    width: 240px;            /* под узкие карточки */
+}
+
+/* Стили карточек */
+.card {
+    border: 1px solid rgba(128, 128, 128, 0.342);
+    background: #f0f0f0;
+    box-sizing: border-box;
+}
+
+.big {
+    width: 480px;
+    height: 480px;
+    /* border-color: gold; */
+}
+
+.high {
+    width: 240px;
+    height: 480px;
+    /* border-color: #ff5722; */
+}
+
+.medium {
+    width: 480px;
+    height: 240px;
+    /* border-color: rgb(30, 55, 194); */
+}
+
+.little {
+    width: 240px;
+    height: 240px;
+    /* border-color: rgb(16, 198, 223); */
+}
+
+
+#title {
+    margin-top: 14px;
+    height: 195px;
+    font-size: 96px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    /* border: 1px solid red; */
+    text-align: center;
+    line-height: 195px;
+}
+
+/* IN REAL LIFE #################################################################################*/
+#main_carts {
+    display: flex;
+    justify-content: center;
+   
+}
+
+#life {
+    display: flex;
+    width: 100vw;
+    border: 1px solid rgba(128, 128, 128, 0.466);
+    justify-content: space-around;
+    margin-bottom: 80px
+}
+
+#lifeblock {
+    display: flex;
+    flex-direction: column;
+    width: 1200px;
+    height: 830px;
+    /* border: 1px solid red; */
+    
+}
+
+#top_title_carts {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-align: left;
+    margin-bottom: 48px;
+}
+
+#middle_title_carts {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    text-align: left;
+    margin-bottom: 97px;
+    
+}
+
+#carts {
+display: flex;
+gap: 60px;
+}
+.img_carts {
+    width: 360px;
+    height: 520px;
+
+    border: 1px solid rgba(128, 128, 128, 0.411);
+}
+
+.name_carts {
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 10px;
+}
+.kitchen_carts {
+    font-size: 14px;
+    font-weight: 400;
+    color: #808080;
+    text-align: center;
+
+}
+
+/* foooter ######################################################################################## */
+
+/* Общие стили для footer (подстрой под свой дизайн) */
+.footer {
+    background-color: #fff;        /* или любой цвет фона */
+    color: #000;
+    font-family: sans-serif;
+    border-top: 1px solid #ccc;     /* если нужна разделительная линия */
+    padding: 60px 0 40px;           /* отступы сверху/снизу */
+    width: 100vw;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Верхняя часть с логотипом и навигацией */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-size: 16px;
+    transition: opacity 0.2s;
+}
+
+.footer-nav a:hover {
+    opacity: 0.6;
+}
+
+/* Слоган */
+.footer-tagline {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: center;
+    margin-bottom: 80px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #333;
+}
+
+/* Колонки */
+.footer-columns {
+    display: flex;
+    justify-content: center;  /* центрирует колонки по горизонтали */
+    gap: 80px;                /* расстояние между колонками (увеличь/уменьши) */
+    margin-bottom: 60px;
+    flex-wrap: wrap;          /* чтобы на узких экранах не ломалось */
+}
+
+.footer-column {
+    text-align: center;       /* центрирует текст внутри колонки */
+    min-width: 120px;         /* минимальная ширина, чтобы колонки не сжимались */
+}
+
+.footer-column h4 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 5px;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #666;
+}
+
+/* Копирайт */
+.footer-copyright {
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+    margin-top: 20px;
+}
+
+#img_people {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* или contain — в зависимости от нужного эффекта */
+}
+
+/* Адаптивность для мобильных */
+#object_tovar {
+    position: absolute;               /* уже есть */
+    width: 245px;
+    height: 245px;
+    overflow: hidden;                 /* скрывает всё, что вылезает */
+}
+
+#object_tovar img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;                /* или contain – подберите нужное */
+    z-index: 1;
+}
+
+#name_tovar {
+    position: absolute;
+    bottom: 10px;                     /* отступ снизу */
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+    color: #bf9898;                      /* если фон тёмный */
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card {
+    overflow: hidden;           /* обрезает всё, что выходит за пределы */
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* равномерно заполняет блок, обрезая лишнее */
+    display: block;             /* убирает лишние отступы снизу */
+}
+
+.img_carts {
+    width: 360px;
+    height: 520px;
+    border: 1px solid green;
+    overflow: hidden;        /* скрывает всё, что выходит за пределы блока */
+    position: relative;      /* необязательно, но может пригодиться */
+}
+
+.img_carts img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* картинка равномерно заполнит блок, возможно обрезаясь */
+    display: block;          /* убирает лишний отступ снизу */
+}
+
